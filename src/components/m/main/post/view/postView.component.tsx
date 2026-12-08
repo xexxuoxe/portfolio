@@ -3,7 +3,7 @@
 import { motion } from 'framer-motion';
 import Loader from '@components/_utiles/loader/loader.component';
 import FadeInMotion from '@components/_utiles/parallax/fadeInMotion.component';
-import NavComponent from '@components/sementic/navigation/nav.component';
+import NavComponent from '@components/portfolio/Header';
 import { useLoader } from '../hooks/useLoader';
 import { usePostActions } from '../hooks/useDelete';
 import PostViewButtons from './components/actionButtons';

@@ -10,8 +10,13 @@
 @include font-face("Paperlogy", "/fonts/Paperlogy-7Bold.ttf", 700, "ttf");
 @include font-face("Paperlogy", "/fonts/Paperlogy-8ExtraBold.ttf", 800, "ttf");
 @include font-face("Paperlogy", "/fonts/Paperlogy-9Black.ttf", 900, "ttf");
+@include font-face("Spoqa Han Sans Neo", "/fonts/SpoqaHanSansNeo-Light.woff2", 300, "woff2");
+@include font-face("Spoqa Han Sans Neo", "/fonts/SpoqaHanSansNeo-Regular.woff2", 400, "woff2");
+@include font-face("Spoqa Han Sans Neo", "/fonts/SpoqaHanSansNeo-Medium.woff2", 500, "woff2");
+@include font-face("Spoqa Han Sans Neo", "/fonts/SpoqaHanSansNeo-Bold.woff2", 700, "woff2");
+
 // Variables
-$font-family-base: 'Pretendard', Roboto, -apple-system, BlinkMacSystemFont, system-ui, 'Helvetica Neue', 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Paperlogy', 'sans-serif', 'Helvetica';
+$font-family-base: 'Spoqa Han Sans Neo', 'Pretendard', Roboto, -apple-system, BlinkMacSystemFont, system-ui, 'Helvetica Neue', 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Paperlogy', 'sans-serif', 'Helvetica';
 $font-size-base: 16px;
 $line-height-base: inherit;
 $color-text: #141414;
@@ -36,15 +41,15 @@ html, body {
   scroll-behavior: smooth;
 
   ::selection {
-    background:#ffd810;
-    color:#000;
+    background:#3355ff;
+    color:#fff;
     text-shadow: none;
   }
   
   * {
-		font-family: 'Helvetica Neue' , 'Paperlogy', 'sans-serif';
-    letter-spacing: -2px;
-	}
+    font-family: $font-family-base;
+    letter-spacing: -0.02em;
+  }
 }
 
 li { list-style: none; }
@@ -62,7 +67,7 @@ address, caption, em, var {
   font-weight: normal;
 }
 
-input, textarea, select { letter-spacing: -3px; }
+input, textarea, select { letter-spacing: -0.02em; }
 input, select { vertical-align: middle; }
 
 ol, ul, dl { list-style: none; }
@@ -78,7 +83,7 @@ img {
 
 hr { display: none; }
 table { border-collapse: collapse; border-spacing: 0; }
-br, p { letter-spacing: -2.6px; }
+
 
 input {
   &:-webkit-autofill,

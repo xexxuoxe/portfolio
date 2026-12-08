@@ -25,6 +25,9 @@ export default function PostItem() {
     <>
       <div className={styles.post_body}>
         <div className={styles.post_table}>
+          {pages.length === 0 && (
+            <p className={styles.post_empty}>아직 남겨진 글이 없어요. 첫 번째 방명록을 남겨주세요!</p>
+          )}
           {paginatedPages.map((page, index) => (
             <div key={index} className={styles.post_card}>
               <div className={styles.post_title}>
@@ -34,11 +37,11 @@ export default function PostItem() {
             </div>
           ))}
         </div>
-        <Pagination
+        {totalPages > 1 && <Pagination
           currentPage={currentPage}
           totalPages={totalPages}
           onPageChange={handlePageChange}
-        />
+        />}
       </div>
     </>
   );

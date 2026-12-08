@@ -1,10 +1,5 @@
-import HomeItemPage from '@components/main/home/home.component';
+import Portfolio from '@components/portfolio/Portfolio';
 
-export default function Main() {
-  return (
-	<div>
-		<HomeItemPage  />
-	</div>
-	
-  );
+export default function Page() {
+	return <Portfolio />;
 }

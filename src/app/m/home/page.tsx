@@ -1,13 +1,5 @@
-/*
-	home main page
-	src/app/home/page.tsx
-*/
-import HomeItemPage from '@components/main/home/home.component';
+import Portfolio from '@components/portfolio/Portfolio';
 
-export default function HomePage() {
-  return (
-	  	<>
-			<HomeItemPage />
-		</>
-  )
+export default function Page() {
+	return <Portfolio />;
 }

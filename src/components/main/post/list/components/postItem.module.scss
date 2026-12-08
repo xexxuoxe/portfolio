@@ -1,12 +1,22 @@
 @use "@styles/common" as *;
 
 .post_body {
-    width: 563px;
+    width: 100%;
+    max-width: 563px;
 
     .post_table {
         @include flex('column');
-        min-height: 500px;
+        min-height: 200px;
         gap: 13px;
+
+        .post_empty {
+            padding: 48px 24px;
+            border: 1px dashed #d5d8de;
+            border-radius: 16px;
+            text-align: center;
+            font-size: 15px;
+            color: #858a96;
+        }
 
         // .post_card {
         //     background: #fff;
@@ -42,7 +52,7 @@
             background: #fff;
             color: #000;
             text-align: left;
-            box-shadow: 0 2px 5px rgba(86, 86, 86, 0.1);
+            border: 1px solid #e6e8ec;
             border-radius: 12px;
             padding: 0;
 
@@ -62,8 +72,8 @@
 
             .post_title {
                 display: inline-block;
-                background: #dbe3f0;
-                border-bottom: 1px solid #cddaee;
+                background: #eef1ff;
+                color: #3355ff;
                 border-radius: 10px;
                 padding: 4px 10px;
                 margin: 10px 10px 0 10px;
@@ -77,11 +87,12 @@
 
             .post_content {
                 padding: 12px 16px;
-                font-size: 16px;
-                color: #444;
-                font-weight: 500;
+                font-size: 15px;
+                line-height: 1.6;
+                color: #4a4f5c;
+                font-weight: 400;
                 word-wrap: break-word;
-                letter-spacing: -2px;
+                
             }
         }
     }

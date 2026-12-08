@@ -9,16 +9,17 @@
         color: #fff;
         font-weight: 400;
         padding: 12px 24px;
-        border-radius: 8px;
-        font-size: 17px;
+        border-radius: 999px;
+        font-size: 15px;
+        font-weight: 700;
         margin-top: 12px;
         border: none;
         transition: all 0.3s;
-        background: #0070f3;
+        background: #111318;
         cursor: pointer;
 
         &:hover {
-            background: #000;
+            background: #3355ff;
         }
 
         &:disabled {
